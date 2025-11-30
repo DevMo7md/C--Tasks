@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Average3NUMs")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0c9bb162edf6f99ea24011a93b7d329d0197bdbc")]
 [assembly: System.Reflection.AssemblyProductAttribute("Average3NUMs")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Average3NUMs")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

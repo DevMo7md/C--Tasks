@@ -1,0 +1,15 @@
+D:\Uni_C#\C# tasks\Average_Until_input999\bin\Debug\net9.0\Average_Until_input999.exe
+D:\Uni_C#\C# tasks\Average_Until_input999\bin\Debug\net9.0\Average_Until_input999.deps.json
+D:\Uni_C#\C# tasks\Average_Until_input999\bin\Debug\net9.0\Average_Until_input999.runtimeconfig.json
+D:\Uni_C#\C# tasks\Average_Until_input999\bin\Debug\net9.0\Average_Until_input999.dll
+D:\Uni_C#\C# tasks\Average_Until_input999\bin\Debug\net9.0\Average_Until_input999.pdb
+D:\Uni_C#\C# tasks\Average_Until_input999\obj\Debug\net9.0\Average_Until_input999.GeneratedMSBuildEditorConfig.editorconfig
+D:\Uni_C#\C# tasks\Average_Until_input999\obj\Debug\net9.0\Average_Until_input999.AssemblyInfoInputs.cache
+D:\Uni_C#\C# tasks\Average_Until_input999\obj\Debug\net9.0\Average_Until_input999.AssemblyInfo.cs
+D:\Uni_C#\C# tasks\Average_Until_input999\obj\Debug\net9.0\Average_Until_input999.csproj.CoreCompileInputs.cache
+D:\Uni_C#\C# tasks\Average_Until_input999\obj\Debug\net9.0\Average_Until_input999.sourcelink.json
+D:\Uni_C#\C# tasks\Average_Until_input999\obj\Debug\net9.0\Average_Until_input999.dll
+D:\Uni_C#\C# tasks\Average_Until_input999\obj\Debug\net9.0\refint\Average_Until_input999.dll
+D:\Uni_C#\C# tasks\Average_Until_input999\obj\Debug\net9.0\Average_Until_input999.pdb
+D:\Uni_C#\C# tasks\Average_Until_input999\obj\Debug\net9.0\Average_Until_input999.genruntimeconfig.cache
+D:\Uni_C#\C# tasks\Average_Until_input999\obj\Debug\net9.0\ref\Average_Until_input999.dll

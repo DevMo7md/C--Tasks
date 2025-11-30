@@ -26,3 +26,18 @@ D:\Uni_C#\CalculateRectangle\obj\Debug\net9.0\refint\FiestRun.dll
 D:\Uni_C#\CalculateRectangle\obj\Debug\net9.0\FiestRun.pdb
 D:\Uni_C#\CalculateRectangle\obj\Debug\net9.0\FiestRun.genruntimeconfig.cache
 D:\Uni_C#\CalculateRectangle\obj\Debug\net9.0\ref\FiestRun.dll
+D:\Uni_C#\C# tasks\CalculateRectangle\bin\Debug\net9.0\FiestRun.exe
+D:\Uni_C#\C# tasks\CalculateRectangle\bin\Debug\net9.0\FiestRun.deps.json
+D:\Uni_C#\C# tasks\CalculateRectangle\bin\Debug\net9.0\FiestRun.runtimeconfig.json
+D:\Uni_C#\C# tasks\CalculateRectangle\bin\Debug\net9.0\FiestRun.dll
+D:\Uni_C#\C# tasks\CalculateRectangle\bin\Debug\net9.0\FiestRun.pdb
+D:\Uni_C#\C# tasks\CalculateRectangle\obj\Debug\net9.0\FiestRun.GeneratedMSBuildEditorConfig.editorconfig
+D:\Uni_C#\C# tasks\CalculateRectangle\obj\Debug\net9.0\FiestRun.AssemblyInfoInputs.cache
+D:\Uni_C#\C# tasks\CalculateRectangle\obj\Debug\net9.0\FiestRun.AssemblyInfo.cs
+D:\Uni_C#\C# tasks\CalculateRectangle\obj\Debug\net9.0\FiestRun.csproj.CoreCompileInputs.cache
+D:\Uni_C#\C# tasks\CalculateRectangle\obj\Debug\net9.0\FiestRun.sourcelink.json
+D:\Uni_C#\C# tasks\CalculateRectangle\obj\Debug\net9.0\FiestRun.dll
+D:\Uni_C#\C# tasks\CalculateRectangle\obj\Debug\net9.0\refint\FiestRun.dll
+D:\Uni_C#\C# tasks\CalculateRectangle\obj\Debug\net9.0\FiestRun.pdb
+D:\Uni_C#\C# tasks\CalculateRectangle\obj\Debug\net9.0\FiestRun.genruntimeconfig.cache
+D:\Uni_C#\C# tasks\CalculateRectangle\obj\Debug\net9.0\ref\FiestRun.dll

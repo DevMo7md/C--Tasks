@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Uni_C#\\C&F_Converter\\C&F_Converter.csproj",
+      "projectUniqueName": "D:\\Uni_C#\\C# tasks\\C&F_Converter\\C&F_Converter.csproj",
       "projectName": "C&F_Converter",
-      "projectPath": "D:\\Uni_C#\\C&F_Converter\\C&F_Converter.csproj",
+      "projectPath": "D:\\Uni_C#\\C# tasks\\C&F_Converter\\C&F_Converter.csproj",
       "packagesPath": "C:\\Users\\moham\\.nuget\\packages\\",
-      "outputPath": "D:\\Uni_C#\\C&F_Converter\\obj\\",
+      "outputPath": "D:\\Uni_C#\\C# tasks\\C&F_Converter\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\moham\\AppData\\Roaming\\NuGet\\NuGet.Config"

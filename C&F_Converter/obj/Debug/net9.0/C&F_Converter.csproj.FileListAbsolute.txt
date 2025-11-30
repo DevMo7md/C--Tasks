@@ -12,3 +12,18 @@ D:\Uni_C#\C&F_Converter\obj\Debug\net9.0\refint\C&F_Converter.dll
 D:\Uni_C#\C&F_Converter\obj\Debug\net9.0\C&F_Converter.pdb
 D:\Uni_C#\C&F_Converter\obj\Debug\net9.0\C&F_Converter.genruntimeconfig.cache
 D:\Uni_C#\C&F_Converter\obj\Debug\net9.0\ref\C&F_Converter.dll
+D:\Uni_C#\C# tasks\C&F_Converter\bin\Debug\net9.0\C&F_Converter.exe
+D:\Uni_C#\C# tasks\C&F_Converter\bin\Debug\net9.0\C&F_Converter.deps.json
+D:\Uni_C#\C# tasks\C&F_Converter\bin\Debug\net9.0\C&F_Converter.runtimeconfig.json
+D:\Uni_C#\C# tasks\C&F_Converter\bin\Debug\net9.0\C&F_Converter.dll
+D:\Uni_C#\C# tasks\C&F_Converter\bin\Debug\net9.0\C&F_Converter.pdb
+D:\Uni_C#\C# tasks\C&F_Converter\obj\Debug\net9.0\C&F_Converter.GeneratedMSBuildEditorConfig.editorconfig
+D:\Uni_C#\C# tasks\C&F_Converter\obj\Debug\net9.0\C&F_Converter.AssemblyInfoInputs.cache
+D:\Uni_C#\C# tasks\C&F_Converter\obj\Debug\net9.0\C&F_Converter.AssemblyInfo.cs
+D:\Uni_C#\C# tasks\C&F_Converter\obj\Debug\net9.0\C&F_Converter.csproj.CoreCompileInputs.cache
+D:\Uni_C#\C# tasks\C&F_Converter\obj\Debug\net9.0\C&F_Converter.sourcelink.json
+D:\Uni_C#\C# tasks\C&F_Converter\obj\Debug\net9.0\C&F_Converter.dll
+D:\Uni_C#\C# tasks\C&F_Converter\obj\Debug\net9.0\refint\C&F_Converter.dll
+D:\Uni_C#\C# tasks\C&F_Converter\obj\Debug\net9.0\C&F_Converter.pdb
+D:\Uni_C#\C# tasks\C&F_Converter\obj\Debug\net9.0\C&F_Converter.genruntimeconfig.cache
+D:\Uni_C#\C# tasks\C&F_Converter\obj\Debug\net9.0\ref\C&F_Converter.dll

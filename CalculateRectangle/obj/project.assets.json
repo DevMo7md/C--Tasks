@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Uni_C#\\CalculateRectangle\\FiestRun.csproj",
+      "projectUniqueName": "D:\\Uni_C#\\C# tasks\\CalculateRectangle\\FiestRun.csproj",
       "projectName": "FiestRun",
-      "projectPath": "D:\\Uni_C#\\CalculateRectangle\\FiestRun.csproj",
+      "projectPath": "D:\\Uni_C#\\C# tasks\\CalculateRectangle\\FiestRun.csproj",
       "packagesPath": "C:\\Users\\moham\\.nuget\\packages\\",
-      "outputPath": "D:\\Uni_C#\\CalculateRectangle\\obj\\",
+      "outputPath": "D:\\Uni_C#\\C# tasks\\CalculateRectangle\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\moham\\AppData\\Roaming\\NuGet\\NuGet.Config"

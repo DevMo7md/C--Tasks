@@ -12,3 +12,18 @@ D:\Uni_C#\Average3NUMs\obj\Debug\net9.0\refint\Average3NUMs.dll
 D:\Uni_C#\Average3NUMs\obj\Debug\net9.0\Average3NUMs.pdb
 D:\Uni_C#\Average3NUMs\obj\Debug\net9.0\Average3NUMs.genruntimeconfig.cache
 D:\Uni_C#\Average3NUMs\obj\Debug\net9.0\ref\Average3NUMs.dll
+D:\Uni_C#\C# tasks\Average3NUMs\bin\Debug\net9.0\Average3NUMs.exe
+D:\Uni_C#\C# tasks\Average3NUMs\bin\Debug\net9.0\Average3NUMs.deps.json
+D:\Uni_C#\C# tasks\Average3NUMs\bin\Debug\net9.0\Average3NUMs.runtimeconfig.json
+D:\Uni_C#\C# tasks\Average3NUMs\bin\Debug\net9.0\Average3NUMs.dll
+D:\Uni_C#\C# tasks\Average3NUMs\bin\Debug\net9.0\Average3NUMs.pdb
+D:\Uni_C#\C# tasks\Average3NUMs\obj\Debug\net9.0\Average3NUMs.GeneratedMSBuildEditorConfig.editorconfig
+D:\Uni_C#\C# tasks\Average3NUMs\obj\Debug\net9.0\Average3NUMs.AssemblyInfoInputs.cache
+D:\Uni_C#\C# tasks\Average3NUMs\obj\Debug\net9.0\Average3NUMs.AssemblyInfo.cs
+D:\Uni_C#\C# tasks\Average3NUMs\obj\Debug\net9.0\Average3NUMs.csproj.CoreCompileInputs.cache
+D:\Uni_C#\C# tasks\Average3NUMs\obj\Debug\net9.0\Average3NUMs.sourcelink.json
+D:\Uni_C#\C# tasks\Average3NUMs\obj\Debug\net9.0\Average3NUMs.dll
+D:\Uni_C#\C# tasks\Average3NUMs\obj\Debug\net9.0\refint\Average3NUMs.dll
+D:\Uni_C#\C# tasks\Average3NUMs\obj\Debug\net9.0\Average3NUMs.pdb
+D:\Uni_C#\C# tasks\Average3NUMs\obj\Debug\net9.0\Average3NUMs.genruntimeconfig.cache
+D:\Uni_C#\C# tasks\Average3NUMs\obj\Debug\net9.0\ref\Average3NUMs.dll

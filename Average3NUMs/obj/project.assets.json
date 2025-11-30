@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Uni_C#\\Average3NUMs\\Average3NUMs.csproj",
+      "projectUniqueName": "D:\\Uni_C#\\C# tasks\\Average3NUMs\\Average3NUMs.csproj",
       "projectName": "Average3NUMs",
-      "projectPath": "D:\\Uni_C#\\Average3NUMs\\Average3NUMs.csproj",
+      "projectPath": "D:\\Uni_C#\\C# tasks\\Average3NUMs\\Average3NUMs.csproj",
       "packagesPath": "C:\\Users\\moham\\.nuget\\packages\\",
-      "outputPath": "D:\\Uni_C#\\Average3NUMs\\obj\\",
+      "outputPath": "D:\\Uni_C#\\C# tasks\\Average3NUMs\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\moham\\AppData\\Roaming\\NuGet\\NuGet.Config"

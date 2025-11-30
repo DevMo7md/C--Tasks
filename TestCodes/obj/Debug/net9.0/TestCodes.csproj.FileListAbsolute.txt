@@ -1,0 +1,15 @@
+D:\Uni_C#\C# tasks\TestCodes\obj\Debug\net9.0\TestCodes.GeneratedMSBuildEditorConfig.editorconfig
+D:\Uni_C#\C# tasks\TestCodes\obj\Debug\net9.0\TestCodes.AssemblyInfoInputs.cache
+D:\Uni_C#\C# tasks\TestCodes\obj\Debug\net9.0\TestCodes.AssemblyInfo.cs
+D:\Uni_C#\C# tasks\TestCodes\obj\Debug\net9.0\TestCodes.csproj.CoreCompileInputs.cache
+D:\Uni_C#\C# tasks\TestCodes\obj\Debug\net9.0\TestCodes.sourcelink.json
+D:\Uni_C#\C# tasks\TestCodes\bin\Debug\net9.0\TestCodes.exe
+D:\Uni_C#\C# tasks\TestCodes\bin\Debug\net9.0\TestCodes.deps.json
+D:\Uni_C#\C# tasks\TestCodes\bin\Debug\net9.0\TestCodes.runtimeconfig.json
+D:\Uni_C#\C# tasks\TestCodes\bin\Debug\net9.0\TestCodes.dll
+D:\Uni_C#\C# tasks\TestCodes\bin\Debug\net9.0\TestCodes.pdb
+D:\Uni_C#\C# tasks\TestCodes\obj\Debug\net9.0\TestCodes.dll
+D:\Uni_C#\C# tasks\TestCodes\obj\Debug\net9.0\refint\TestCodes.dll
+D:\Uni_C#\C# tasks\TestCodes\obj\Debug\net9.0\TestCodes.pdb
+D:\Uni_C#\C# tasks\TestCodes\obj\Debug\net9.0\TestCodes.genruntimeconfig.cache
+D:\Uni_C#\C# tasks\TestCodes\obj\Debug\net9.0\ref\TestCodes.dll

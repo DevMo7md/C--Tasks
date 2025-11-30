@@ -1,0 +1,15 @@
+D:\Uni_C#\C# tasks\PrintSumOfEvenFrom2TO30\bin\Debug\net9.0\PrintSumOfEvenFrom2TO30.exe
+D:\Uni_C#\C# tasks\PrintSumOfEvenFrom2TO30\bin\Debug\net9.0\PrintSumOfEvenFrom2TO30.deps.json
+D:\Uni_C#\C# tasks\PrintSumOfEvenFrom2TO30\bin\Debug\net9.0\PrintSumOfEvenFrom2TO30.runtimeconfig.json
+D:\Uni_C#\C# tasks\PrintSumOfEvenFrom2TO30\bin\Debug\net9.0\PrintSumOfEvenFrom2TO30.dll
+D:\Uni_C#\C# tasks\PrintSumOfEvenFrom2TO30\bin\Debug\net9.0\PrintSumOfEvenFrom2TO30.pdb
+D:\Uni_C#\C# tasks\PrintSumOfEvenFrom2TO30\obj\Debug\net9.0\PrintSumOfEvenFrom2TO30.GeneratedMSBuildEditorConfig.editorconfig
+D:\Uni_C#\C# tasks\PrintSumOfEvenFrom2TO30\obj\Debug\net9.0\PrintSumOfEvenFrom2TO30.AssemblyInfoInputs.cache
+D:\Uni_C#\C# tasks\PrintSumOfEvenFrom2TO30\obj\Debug\net9.0\PrintSumOfEvenFrom2TO30.AssemblyInfo.cs
+D:\Uni_C#\C# tasks\PrintSumOfEvenFrom2TO30\obj\Debug\net9.0\PrintSumOfEvenFrom2TO30.csproj.CoreCompileInputs.cache
+D:\Uni_C#\C# tasks\PrintSumOfEvenFrom2TO30\obj\Debug\net9.0\PrintSumOfEvenFrom2TO30.sourcelink.json
+D:\Uni_C#\C# tasks\PrintSumOfEvenFrom2TO30\obj\Debug\net9.0\PrintSumOfEvenFrom2TO30.dll
+D:\Uni_C#\C# tasks\PrintSumOfEvenFrom2TO30\obj\Debug\net9.0\refint\PrintSumOfEvenFrom2TO30.dll
+D:\Uni_C#\C# tasks\PrintSumOfEvenFrom2TO30\obj\Debug\net9.0\PrintSumOfEvenFrom2TO30.pdb
+D:\Uni_C#\C# tasks\PrintSumOfEvenFrom2TO30\obj\Debug\net9.0\PrintSumOfEvenFrom2TO30.genruntimeconfig.cache
+D:\Uni_C#\C# tasks\PrintSumOfEvenFrom2TO30\obj\Debug\net9.0\ref\PrintSumOfEvenFrom2TO30.dll
